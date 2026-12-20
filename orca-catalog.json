@@ -17,6 +17,70 @@
       ],
       "releases": [
         {
+          "version": "0.1.2",
+          "commit": "3fcd4f38bdee13a7c9bc7ef8e74e5489b2a8c50b",
+          "contentHash": "f6e8157607cee4cc0e6c539eac2c06935a8b851187b812a7cc7b0d38cd7cf089",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.300",
+          "name": "CLI Auth Status",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "CLI Auth"
+            },
+            {
+              "kind": "commands",
+              "name": "CLI Auth: Show status panel"
+            },
+            {
+              "kind": "commands",
+              "name": "CLI Auth: Check all now"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "CLI auth"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "storage:own",
+            "workspace:read",
+            "workspace:write",
+            "terminal:send",
+            "notifications:show"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/zoispag.cli-auth-status/icon.png",
+              "alt": "A yellow key on a dark rounded square",
+              "sha256": "8f88d5a896fc2f838a1fb2b43af475718834686fd3886f3a79959c1acd071a69",
+              "width": 256,
+              "height": 256
+            },
+            "cover": {
+              "path": "assets/zoispag.cli-auth-status/cover.png",
+              "alt": "CLI Auth Status: a panel listing CLIs such as AWS, Teleport, Kubernetes and Vault with their login status",
+              "sha256": "e1926ef0212377145fcad9eb3ff530c181e13eb3e1d65161425cf9689f166a02",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/zoispag.cli-auth-status/screenshot-panel.png",
+                "alt": "The CLI Auth panel: one row per CLI with a status dot, who you are logged in as, when it was checked, and a Log in button",
+                "sha256": "77e3de548277b847448165e615ca2c306a552c8c8c8784a036e7ca0af1daaadd",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/zoispag/orca-cli-auth",
+          "homepage": "https://github.com/zoispag/orca-cli-auth",
+          "updatedAt": "2026-12-20",
+          "changelog": "Teleport: optional user and auth connector for login. Azure: optional tenant and scope for check and login."
+        },
+        {
           "version": "0.1.1",
           "commit": "1fcd70b5bb4dccbe671853b84ac35688a98361c9",
           "contentHash": "a7219874e1d638797da05f9f0ad6bf45a3e162d38fcb6ad6e7ebe64b0f74de59",
